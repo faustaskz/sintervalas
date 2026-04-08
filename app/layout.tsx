@@ -19,22 +19,16 @@ export const metadata: Metadata = {
   title: 'Ilgas Amžius | Statome amžiams',
   description: 'UAB „Ilgas Amžius" — statybos ir renovacijos paslaugos Vilniuje. Kokybė, kuri išlieka.',
   generator: 'v0.app',
+  openGraph: {
+    images: [{ url: '/ilgasamzius.png' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: ['/ilgasamzius.png'],
+  },
   icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+    icon: '/favicon-32x32.png',
+    apple: '/favicon-32x32.png',
   },
 }
 
