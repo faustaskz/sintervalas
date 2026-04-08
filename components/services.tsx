@@ -1,0 +1,94 @@
+"use client"
+
+import { motion, useInView } from "framer-motion"
+import { useRef } from "react"
+import { Building2, RefreshCw, Paintbrush, Cog, ClipboardList, MessageCircle, ArrowRight } from "lucide-react"
+
+const services = [
+  {
+    icon: Building2,
+    title: "Nauja Statyba",
+    description: "Gyvenamųjų ir komercinių pastatų statyba nuo nulio. Žemės darbai, konstrukcijos, stogas, apdaila."
+  },
+  {
+    icon: RefreshCw,
+    title: "Renovacija",
+    description: "Daugiabučių, privačių namų ir komercinių pastatų atnaujinimas. Fasadai, stogai, inžinerija, interjerai."
+  },
+  {
+    icon: Paintbrush,
+    title: "Apdailos darbai",
+    description: "Aukštos kokybės vidaus apdaila: gipsas, dažymas, grindys, plytelės, lubos, santechnika."
+  },
+  {
+    icon: Cog,
+    title: "Inžinerinės sistemos",
+    description: "Elektros instaliacija, vandentiekis, šildymas, vėdinimas, apsaugos sistemos."
+  },
+  {
+    icon: ClipboardList,
+    title: "Projektų valdymas",
+    description: "Statybos proceso priežiūra, terminų kontrolė, subrangovų koordinavimas."
+  },
+  {
+    icon: MessageCircle,
+    title: "Konsultacijos",
+    description: "Nemokamos konsultacijos: sąmatos, medžiagos, technologijos, leidimai."
+  }
+]
+
+export function Services() {
+  const sectionRef = useRef(null)
+  const isInView = useInView(sectionRef, { once: true, margin: "-100px" })
+
+  return (
+    <section id="paslaugos" ref={sectionRef} className="py-24 lg:py-40 bg-stone">
+      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+        {/* Section Header */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          className="mb-16 lg:mb-24"
+        >
+          <span className="text-olive uppercase tracking-[0.2em] text-xs font-medium">
+            Ką mes darome
+          </span>
+          <h2 className="font-serif text-5xl sm:text-6xl lg:text-7xl text-forest mt-4">
+            Paslaugos
+          </h2>
+        </motion.div>
+
+        {/* Services Grid */}
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {services.map((service, index) => (
+            <motion.div
+              key={service.title}
+              initial={{ opacity: 0, y: 40 }}
+              animate={isInView ? { opacity: 1, y: 0 } : {}}
+              transition={{ 
+                duration: 0.8, 
+                ease: [0.16, 1, 0.3, 1],
+                delay: index * 0.1
+              }}
+              className="group bg-forest p-8 lg:p-10 relative overflow-hidden"
+            >
+              {/* Bronze accent line */}
+              <div className="absolute top-0 left-0 right-0 h-1 bg-bronze" />
+              
+              <service.icon className="w-10 h-10 text-bronze mb-6" strokeWidth={1.5} />
+              
+              <h3 className="font-serif text-2xl text-parchment mb-4">
+                {service.title}
+              </h3>
+              
+              <p className="text-parchment/70 leading-relaxed">
+                {service.description}
+              </p>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
