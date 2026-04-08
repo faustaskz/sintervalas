@@ -7,7 +7,7 @@ import { Check } from "lucide-react"
 function AnimatedCounter({ end, suffix = "", duration = 2 }: { end: number; suffix?: string; duration?: number }) {
   const [count, setCount] = useState(0)
   const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, margin: "-100px" })
+  const isInView = useInView(ref, { once: true, amount: 0.1 })
 
   useEffect(() => {
     if (isInView) {
@@ -40,7 +40,7 @@ const reasons = [
 
 export function WhyUs() {
   const sectionRef = useRef(null)
-  const isInView = useInView(sectionRef, { once: true, margin: "-100px" })
+  const isInView = useInView(sectionRef, { once: true, amount: 0.1 })
 
   return (
     <section ref={sectionRef} className="relative">

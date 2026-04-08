@@ -39,7 +39,7 @@ const services = [
 
 export function Services() {
   const sectionRef = useRef(null)
-  const isInView = useInView(sectionRef, { once: true, margin: "-100px" })
+  const isInView = useInView(sectionRef, { once: true, amount: 0.05 })
 
   return (
     <section id="paslaugos" ref={sectionRef} className="py-24 lg:py-40 bg-stone">
@@ -71,7 +71,7 @@ export function Services() {
                 ease: [0.16, 1, 0.3, 1],
                 delay: index * 0.1
               }}
-              className="group bg-forest p-8 lg:p-10 relative overflow-hidden transition-[transform,box-shadow] duration-500 ease-out hover:-translate-y-1 hover:scale-[1.012] hover:shadow-[0_12px_40px_rgba(0,0,0,0.18)]"
+              className="group bg-forest p-8 lg:p-10 relative overflow-hidden transition-[transform,box-shadow] duration-500 ease-out hover:-translate-y-1 hover:scale-[1.012] hover:shadow-[0_12px_40px_rgba(0,0,0,0.18)] active:-translate-y-1 active:scale-[1.012] active:shadow-[0_12px_40px_rgba(0,0,0,0.18)]"
             >
               {/* Bronze accent line */}
               <div className="absolute top-0 left-0 right-0 h-1 bg-bronze" />
@@ -89,7 +89,7 @@ export function Services() {
               {/* Arrow indicator — appears on hover */}
               <div className="mt-6 flex justify-end">
                 <ArrowRight
-                  className="w-4 h-4 text-bronze opacity-0 -translate-x-1 group-hover:opacity-60 group-hover:translate-x-0 transition-[opacity,transform] duration-300 ease-out"
+                  className="w-4 h-4 text-bronze opacity-40 sm:opacity-0 sm:-translate-x-1 group-hover:opacity-60 group-hover:translate-x-0 group-active:opacity-60 group-active:translate-x-0 transition-[opacity,transform] duration-300 ease-out"
                   strokeWidth={1.5}
                 />
               </div>

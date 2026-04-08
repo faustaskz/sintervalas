@@ -6,7 +6,7 @@ import { useRef, useEffect, useState } from "react"
 function AnimatedCounter({ end, suffix = "", duration = 2 }: { end: number; suffix?: string; duration?: number }) {
   const [count, setCount] = useState(0)
   const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, margin: "-100px" })
+  const isInView = useInView(ref, { once: true, amount: 0.1 })
 
   useEffect(() => {
     if (isInView) {
@@ -32,7 +32,7 @@ function AnimatedCounter({ end, suffix = "", duration = 2 }: { end: number; suff
 
 export function Manifesto() {
   const sectionRef = useRef(null)
-  const isInView = useInView(sectionRef, { once: true, margin: "-100px" })
+  const isInView = useInView(sectionRef, { once: true, amount: 0.1 })
 
   return (
     <section id="apie" ref={sectionRef} className="py-24 lg:py-40 bg-forest relative">
