@@ -25,9 +25,9 @@ export function Contact() {
       {/* Gold divider line */}
       <div className="absolute top-0 left-0 right-0 h-px bg-bronze/30" />
 
-      <div className="grid lg:grid-cols-5">
-        {/* Left - Contact Form (60%) */}
-        <div className="lg:col-span-3 bg-forest py-24 lg:py-40 px-6 lg:px-16">
+      <div className="grid lg:grid-cols-2">
+        {/* Left - Contact Form */}
+        <div className="bg-forest py-24 lg:py-40 px-6 lg:px-16">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
@@ -121,13 +121,13 @@ export function Contact() {
           </motion.div>
         </div>
 
-        {/* Right - Map (40%) */}
-        <div className="lg:col-span-2 h-[400px] lg:h-auto">
+        {/* Right - Map */}
+        <div className="h-[400px] lg:h-auto">
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d36966.13451508629!2d25.219093374999998!3d54.687156!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46dd93fb5c6408f5%3A0x400d18c70e9dc40!2sVilnius%2C%20Lithuania!5e0!3m2!1sen!2sus!4v1699900000000!5m2!1sen!2sus"
+            src="https://maps.google.com/maps?q=Vilties+g.+20A,+Panevezys,+Lithuania&t=m&z=15&output=embed"
             width="100%"
             height="100%"
-            style={{ border: 0, filter: "grayscale(100%) contrast(1.2)" }}
+            style={{ border: 0 }}
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
