@@ -35,10 +35,10 @@ export function Contact() {
             className="max-w-xl"
           >
             <span className="text-bronze uppercase tracking-[0.2em] text-xs font-medium">
-              Susisiekite
+              Get in touch
             </span>
             <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-parchment mt-4 mb-12">
-              Kontaktai
+              Contacts
             </h2>
 
             {/* Contact Details */}
@@ -46,29 +46,29 @@ export function Contact() {
               <div className="flex items-start gap-4">
                 <MapPin className="w-5 h-5 text-bronze flex-shrink-0 mt-1" />
                 <div>
-                  <p className="text-parchment font-medium">UAB „Ilgas Amžius"</p>
-                  <p className="text-parchment/70">Vilnius, Lietuva</p>
+                  <p className="text-parchment font-medium">UAB „Sintervalas"</p>
+                  <p className="text-parchment/70">Lithuania</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
                 <Phone className="w-5 h-5 text-bronze flex-shrink-0 mt-1" />
                 <div>
-                  <p className="text-parchment/70">Tel:</p>
-                  <p className="text-parchment font-medium">+370 600 00000</p>
+                  <p className="text-parchment/70">Phone:</p>
+                  <p className="text-parchment font-medium">+37068538522</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
                 <Mail className="w-5 h-5 text-bronze flex-shrink-0 mt-1" />
                 <div>
-                  <p className="text-parchment/70">El. paštas:</p>
-                  <p className="text-parchment font-medium">info@ilgasamzius.lt</p>
+                  <p className="text-parchment/70">Email:</p>
+                  <p className="text-parchment font-medium">info@sintervalas.lt</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
                 <Clock className="w-5 h-5 text-bronze flex-shrink-0 mt-1" />
                 <div>
-                  <p className="text-parchment/70">Darbo laikas:</p>
-                  <p className="text-parchment font-medium">I–V 8:00–18:00</p>
+                  <p className="text-parchment/70">Working hours:</p>
+                  <p className="text-parchment font-medium">Mon–Fri 7:30–16:30</p>
                 </div>
               </div>
             </div>
@@ -80,7 +80,7 @@ export function Contact() {
                 <input
                   type="text"
                   id="name"
-                  placeholder="Jūsų vardas"
+                  placeholder="Your name"
                   value={formData.name}
                   onChange={(e) => setFormData({...formData, name: e.target.value})}
                   className="w-full bg-transparent border-b border-parchment/30 py-4 text-parchment placeholder:text-parchment/50 focus:outline-none focus:border-bronze transition-colors"
@@ -92,7 +92,7 @@ export function Contact() {
                 <input
                   type="tel"
                   id="phone"
-                  placeholder="Telefono numeris"
+                  placeholder="Phone number"
                   value={formData.phone}
                   onChange={(e) => setFormData({...formData, phone: e.target.value})}
                   className="w-full bg-transparent border-b border-parchment/30 py-4 text-parchment placeholder:text-parchment/50 focus:outline-none focus:border-bronze transition-colors"
@@ -104,7 +104,7 @@ export function Contact() {
                 <textarea
                   id="message"
                   rows={4}
-                  placeholder="Jūsų žinutė"
+                  placeholder="Your message"
                   value={formData.message}
                   onChange={(e) => setFormData({...formData, message: e.target.value})}
                   className="w-full bg-transparent border-b border-parchment/30 py-4 text-parchment placeholder:text-parchment/50 focus:outline-none focus:border-bronze transition-colors resize-none"
@@ -115,7 +115,7 @@ export function Contact() {
                 type="submit"
                 className="px-8 py-4 bg-bronze text-parchment font-medium tracking-wider uppercase text-sm hover:bg-bronze/90 transition-colors duration-300"
               >
-                Siųsti žinutę
+                Send message
               </button>
             </form>
           </motion.div>
@@ -131,7 +131,7 @@ export function Contact() {
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            title="Mūsų vieta Vilniuje"
+            title="Sintervalas location"
           />
         </div>
       </div>

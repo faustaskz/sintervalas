@@ -2,38 +2,38 @@
 
 import { motion, useInView } from "framer-motion"
 import { useRef } from "react"
-import { Building2, RefreshCw, Paintbrush, Cog, ClipboardList, MessageCircle, ArrowRight } from "lucide-react"
+import { Building2, Layers, Frame, PanelTop, HardHat, ClipboardList, ArrowRight } from "lucide-react"
 
 const services = [
   {
     icon: Building2,
-    title: "Nauja Statyba",
-    description: "Gyvenamųjų ir komercinių pastatų statyba nuo nulio. Žemės darbai, konstrukcijos, stogas, apdaila."
+    title: "Monolithic & Reinforced Concrete",
+    description: "Installation of monolithic and reinforced concrete structures for residential, commercial and industrial buildings."
   },
   {
-    icon: RefreshCw,
-    title: "Renovacija",
-    description: "Daugiabučių, privačių namų ir komercinių pastatų atnaujinimas. Fasadai, stogai, inžinerija, interjerai."
+    icon: Layers,
+    title: "Brick Wall Installation",
+    description: "Support and finishing brick wall installation — load-bearing and partition walls built to the strictest standards."
   },
   {
-    icon: Paintbrush,
-    title: "Apdailos darbai",
-    description: "Aukštos kokybės vidaus apdaila: gipsas, dažymas, grindys, plytelės, lubos, santechnika."
+    icon: Frame,
+    title: "Metal Structure Installation",
+    description: "Design and erection of steel and metal structural frameworks for large-scale construction projects."
   },
   {
-    icon: Cog,
-    title: "Inžinerinės sistemos",
-    description: "Elektros instaliacija, vandentiekis, šildymas, vėdinimas, apsaugos sistemos."
+    icon: PanelTop,
+    title: "Facade Panel Mounting",
+    description: "External wall finishing and facade panel mounting — weatherproof, energy-efficient, and visually precise."
+  },
+  {
+    icon: HardHat,
+    title: "General Construction",
+    description: "Full-cycle construction management from ground works and foundations through to handover."
   },
   {
     icon: ClipboardList,
-    title: "Projektų valdymas",
-    description: "Statybos proceso priežiūra, terminų kontrolė, subrangovų koordinavimas."
-  },
-  {
-    icon: MessageCircle,
-    title: "Konsultacijos",
-    description: "Nemokamos konsultacijos: sąmatos, medžiagos, technologijos, leidimai."
+    title: "Project Management",
+    description: "End-to-end project supervision: scheduling, cost control, subcontractor coordination."
   }
 ]
 
@@ -52,10 +52,10 @@ export function Services() {
           className="mb-16 lg:mb-24"
         >
           <span className="text-olive uppercase tracking-[0.2em] text-xs font-medium">
-            Ką mes darome
+            What we do
           </span>
           <h2 className="font-serif text-5xl sm:text-6xl lg:text-7xl text-forest mt-4">
-            Paslaugos
+            Our Services
           </h2>
         </motion.div>
 

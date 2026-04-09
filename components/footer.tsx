@@ -3,10 +3,10 @@
 import Link from "next/link"
 
 const navLinks = [
-  { href: "#apie", label: "Apie mus" },
-  { href: "#paslaugos", label: "Paslaugos" },
-  { href: "#projektai", label: "Projektai" },
-  { href: "#kontaktai", label: "Kontaktai" },
+  { href: "#apie", label: "About Us" },
+  { href: "#paslaugos", label: "Service" },
+  { href: "#projektai", label: "Projects" },
+  { href: "#kontaktai", label: "Contacts" },
 ]
 
 export function Footer() {
@@ -34,18 +34,16 @@ export function Footer() {
           {/* Left - Logo & Tagline */}
           <div>
             <Link href="/" className="inline-block">
-              <div className="border border-bronze/60 px-4 py-2 bg-forest/50">
-                <div className="flex flex-col items-center leading-none">
-                  <span className="text-parchment text-xs tracking-[0.3em] font-sans">ILGAS</span>
-                  <span className="text-parchment text-sm font-bold tracking-wider font-serif">AMŽIUS</span>
-                </div>
+              <div className="flex flex-col leading-none">
+                <span className="text-parchment text-xs tracking-[0.3em] font-sans font-bold">SINTERVALAS</span>
+                <span className="text-bronze text-xs tracking-[0.25em] font-sans mt-0.5">STATYBA</span>
               </div>
             </Link>
             <p className="text-parchment/70 mt-6 font-serif text-lg italic">
-              Statome amžiams.
+              Build with art.
             </p>
             <p className="text-parchment/50 text-sm mt-4">
-              © 2026 Ilgas Amžius. Visos teisės saugomos.
+              © 2026 Sintervalas. All rights reserved.
             </p>
           </div>
 
@@ -67,16 +65,16 @@ export function Footer() {
 
           {/* Right - Contact Info */}
           <div className="lg:text-right">
-            <p className="text-parchment/60 text-sm">Vilnius, Lietuva</p>
-            <p className="text-parchment/60 text-sm mt-1">info@ilgasamzius.lt</p>
-            <p className="text-parchment/60 text-sm mt-1">+370 600 00000</p>
+            <p className="text-parchment/60 text-sm">Lithuania</p>
+            <p className="text-parchment/60 text-sm mt-1">info@sintervalas.lt</p>
+            <p className="text-parchment/60 text-sm mt-1">+37068538522</p>
           </div>
         </div>
 
         {/* Bottom Bar */}
         <div className="mt-16 pt-8 border-t border-bronze/20">
           <p className="text-center text-bronze/80 text-sm tracking-[0.15em] uppercase">
-            Kokybė, kuri išlieka.
+            Quality that endures.
           </p>
         </div>
       </div>

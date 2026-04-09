@@ -48,8 +48,8 @@ export function Manifesto() {
           className="text-center mb-20 lg:mb-32"
         >
           <p className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-parchment leading-relaxed max-w-5xl mx-auto text-balance">
-            &ldquo;Kiekvienas pastatas — tai ne tik medžiaga ir darbas.
-            <span className="text-bronze"> Tai istorija, kurią pasakos ateinančios kartos.</span>&rdquo;
+            &ldquo;Every structure is more than material and labor.
+            <span className="text-bronze"> It is a story that future generations will tell.</span>&rdquo;
           </p>
         </motion.blockquote>
 
@@ -62,9 +62,9 @@ export function Manifesto() {
             transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
           >
             <p className="text-parchment/80 text-lg lg:text-xl leading-relaxed">
-              UAB „Ilgas Amžius" — statybos įmonė, kuri tiki, kad kokybė neturi galiojimo termino. 
-              Dirbame su privačiais klientais, verslo ir valstybiniais objektais. 
-              Kiekvienas projektas — tai atsakomybė prieš ateitį.
+              UAB „Sintervalas" is a construction company that believes quality has no expiry date.
+              We work with private clients, commercial and public sector projects.
+              Every project is a commitment to the future.
             </p>
           </motion.div>
 
@@ -79,19 +79,19 @@ export function Manifesto() {
               <span className="font-serif text-5xl lg:text-6xl text-bronze">
                 <AnimatedCounter end={12} suffix="+" />
               </span>
-              <span className="text-parchment/70 uppercase tracking-wider text-sm">Metų patirties</span>
+              <span className="text-parchment/70 uppercase tracking-wider text-sm">Years of experience</span>
             </div>
             <div className="flex items-baseline gap-4 border-b border-bronze/30 pb-6">
               <span className="font-serif text-5xl lg:text-6xl text-bronze">
                 <AnimatedCounter end={150} suffix="+" />
               </span>
-              <span className="text-parchment/70 uppercase tracking-wider text-sm">Užbaigtų objektų</span>
+              <span className="text-parchment/70 uppercase tracking-wider text-sm">Completed projects</span>
             </div>
             <div className="flex items-baseline gap-4">
               <span className="font-serif text-5xl lg:text-6xl text-bronze">
                 <AnimatedCounter end={100} suffix="%" />
               </span>
-              <span className="text-parchment/70 uppercase tracking-wider text-sm">Garantija kiekvienam darbui</span>
+              <span className="text-parchment/70 uppercase tracking-wider text-sm">Quality guarantee on every project</span>
             </div>
           </motion.div>
         </div>

@@ -32,10 +32,10 @@ function AnimatedCounter({ end, suffix = "", duration = 2 }: { end: number; suff
 }
 
 const reasons = [
-  "Dirbame tik su sertifikuotomis medžiagomis",
-  "Fiksuota kaina — be staigmenų sąskaitoje",
-  "Garantija visiems darbams iki 5 metų",
-  "Nuosavas darbininkų kolektyvas — be subrangovų"
+  "We work exclusively with certified materials and proven suppliers",
+  "Fixed pricing — no surprise invoices at the end of the project",
+  "Up to 5-year quality guarantee on all completed works",
+  "Our own in-house workforce — no dependency on subcontractors"
 ]
 
 export function WhyUs() {
@@ -57,19 +57,19 @@ export function WhyUs() {
               <span className="font-serif text-6xl lg:text-8xl text-bronze">
                 <AnimatedCounter end={12} suffix="+" />
               </span>
-              <p className="text-parchment/70 uppercase tracking-wider text-sm mt-2">Metų rinkoje</p>
+              <p className="text-parchment/70 uppercase tracking-wider text-sm mt-2">Years on the market</p>
             </div>
             <div>
               <span className="font-serif text-6xl lg:text-8xl text-bronze">
                 <AnimatedCounter end={150} suffix="+" />
               </span>
-              <p className="text-parchment/70 uppercase tracking-wider text-sm mt-2">Projektų užbaigta</p>
+              <p className="text-parchment/70 uppercase tracking-wider text-sm mt-2">Projects completed</p>
             </div>
             <div>
               <span className="font-serif text-6xl lg:text-8xl text-bronze">
                 <AnimatedCounter end={3} />
               </span>
-              <p className="text-parchment/70 uppercase tracking-wider text-sm mt-2">Mėnesių — vidutinis projekto terminas</p>
+              <p className="text-parchment/70 uppercase tracking-wider text-sm mt-2">Months — average project delivery time</p>
             </div>
           </motion.div>
         </div>
@@ -82,7 +82,7 @@ export function WhyUs() {
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
           >
             <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-forest mb-12">
-              Kodėl „Ilgas Amžius"?
+              Why Sintervalas?
             </h2>
 
             <div className="space-y-6">

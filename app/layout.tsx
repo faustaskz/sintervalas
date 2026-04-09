@@ -16,15 +16,15 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: 'Ilgas Amžius | Statome amžiams',
-  description: 'UAB „Ilgas Amžius" — statybos ir renovacijos paslaugos Vilniuje. Kokybė, kuri išlieka.',
+  title: 'Sintervalas | Build with Art',
+  description: 'UAB „Sintervalas" — statybos paslaugos: monolitinės konstrukcijos, mūro darbai, metalinės konstrukcijos, fasadų montavimas.',
   generator: 'v0.app',
   openGraph: {
-    images: [{ url: '/ilgasamzius.png' }],
+    images: [{ url: '/icon.svg' }],
   },
   twitter: {
     card: 'summary_large_image',
-    images: ['/ilgasamzius.png'],
+    images: ['/icon.svg'],
   },
   icons: {
     icon: '/favicon-32x32.png',

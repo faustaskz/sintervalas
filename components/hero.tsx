@@ -41,12 +41,12 @@ export function Hero() {
             transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
           >
             {/* Manifesto Headline */}
-            <h1 
+            <h1
               className="font-serif text-parchment leading-[1.05] tracking-[-0.02em]"
               style={{ fontSize: 'clamp(2.5rem, 6vw, 5.5rem)' }}
             >
-              <span className="block">Statome ne tik šiandienai.</span>
-              <span className="block text-bronze">Statome ilgam.</span>
+              <span className="block">Build with precision.</span>
+              <span className="block text-bronze">Build with art.</span>
             </h1>
           </motion.div>
 
@@ -57,11 +57,11 @@ export function Hero() {
             className="mt-6 sm:mt-8 lg:mt-10"
           >
             {/* Subtext */}
-            <p 
+            <p
               className="text-parchment/70 tracking-[0.15em] uppercase leading-relaxed max-w-md"
               style={{ fontSize: 'clamp(0.7rem, 1.2vw, 0.875rem)' }}
             >
-              Statybos ir renovacijos paslaugos Vilniuje bei visoje Lietuvoje
+              Construction services across Lithuania — we hold ourselves to the strictest requirements
             </p>
           </motion.div>
 
@@ -76,13 +76,13 @@ export function Hero() {
               onClick={() => scrollToSection("#paslaugos")}
               className="px-6 sm:px-8 py-3.5 sm:py-4 bg-bronze text-parchment font-medium tracking-wider uppercase text-xs sm:text-sm hover:bg-bronze/90 hover:-translate-y-px hover:shadow-[0_6px_24px_rgba(0,0,0,0.25)] transition-[background-color,transform,box-shadow] duration-300 ease-out"
             >
-              Mūsų paslaugos
+              Our Services
             </button>
             <button
               onClick={() => scrollToSection("#kontaktai")}
               className="px-6 sm:px-8 py-3.5 sm:py-4 border border-parchment/40 text-parchment font-medium tracking-wider uppercase text-xs sm:text-sm hover:bg-parchment/10 hover:border-parchment/70 hover:-translate-y-px transition-[background-color,border-color,transform] duration-300 ease-out"
             >
-              Susisiekite
+              Contact Us
             </button>
           </motion.div>
         </div>

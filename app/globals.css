@@ -4,33 +4,33 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Ilgas Amžius Brand Colors */
-  --forest: #0E1F17;
-  --bronze: #8B6914;
-  --parchment: #F0EBE0;
-  --stone: #EDE8DF;
-  --olive: #4A5E3A;
-  --deep-dark: #080F0A;
-  
-  --background: #0E1F17;
-  --foreground: #F0EBE0;
-  --card: #0E1F17;
-  --card-foreground: #F0EBE0;
-  --popover: #0E1F17;
-  --popover-foreground: #F0EBE0;
-  --primary: #8B6914;
-  --primary-foreground: #F0EBE0;
-  --secondary: #EDE8DF;
-  --secondary-foreground: #0E1F17;
-  --muted: #4A5E3A;
-  --muted-foreground: #F0EBE0;
-  --accent: #8B6914;
-  --accent-foreground: #F0EBE0;
+  /* Sintervalas Brand Colors */
+  --forest: #2D2D2D;
+  --bronze: #C4872A;
+  --parchment: #F5F3EF;
+  --stone: #EBEBEB;
+  --olive: #8A6A3A;
+  --deep-dark: #1A1A1A;
+
+  --background: #2D2D2D;
+  --foreground: #F5F3EF;
+  --card: #2D2D2D;
+  --card-foreground: #F5F3EF;
+  --popover: #2D2D2D;
+  --popover-foreground: #F5F3EF;
+  --primary: #C4872A;
+  --primary-foreground: #F5F3EF;
+  --secondary: #EBEBEB;
+  --secondary-foreground: #2D2D2D;
+  --muted: #8A6A3A;
+  --muted-foreground: #F5F3EF;
+  --accent: #C4872A;
+  --accent-foreground: #F5F3EF;
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: #8B6914;
-  --input: #4A5E3A;
-  --ring: #8B6914;
+  --border: #C4872A;
+  --input: #8A6A3A;
+  --ring: #C4872A;
   --radius: 0.25rem;
 }
 
@@ -63,12 +63,12 @@
   --radius-xl: calc(var(--radius) + 4px);
   
   /* Brand Colors */
-  --color-forest: #0E1F17;
-  --color-bronze: #8B6914;
-  --color-parchment: #F0EBE0;
-  --color-stone: #EDE8DF;
-  --color-olive: #4A5E3A;
-  --color-deep-dark: #080F0A;
+  --color-forest: #2D2D2D;
+  --color-bronze: #C4872A;
+  --color-parchment: #F5F3EF;
+  --color-stone: #EBEBEB;
+  --color-olive: #8A6A3A;
+  --color-deep-dark: #1A1A1A;
 }
 
 @layer base {
@@ -105,14 +105,14 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #0E1F17;
+  background: #2D2D2D;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #8B6914;
+  background: #C4872A;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #a57d1a;
+  background: #D49A3A;
 }
